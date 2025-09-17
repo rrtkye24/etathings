@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About Eta</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav>
+      <div class="container nav-container">
+        <a href="#" class="nav-brand">About Eta</a>
+        <button class="menu-toggle" id="menuToggle">
+          <i class="fas fa-bars"></i>
+        </button>
+        <ul class="nav-menu" id="navMenu">
+          <li><a href="#about" onclick="alert('About clicked!')">About</a></li>
+          <li>
+            <a href="#contact" onclick="alert('Contact clicked!')">Contact</a>
+          </li>
+          <li>
+            <a href="#hobbies" onclick="alert('hobbies clicked!')">Hobbies</a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <main class="container">
+      <section class="hero" id="about">
+        <div class="profile-photo">
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHtFvCo0N-OURN-yvNR4vc9mmS6d8YC5OM-ot7anidCdjJ34vtRbIZZslDGYJZQLkeC_Q&usqp=CAU"
+            alt="Profile photo of Margaretha Teja Kusuma"
+          />
+        </div>
+        <div class="hero-text">
+          <h1>Margaretha Teja Kusuma</h1>
+          <p>
+            Hello! I am a web developer passionate about creating beautiful and
+            responsive websites. I love learning new technologies and improving
+            my skills.
+          </p>
+
+          <div class="social-links">
+            <div class="social-card">
+              <a
+                href="https://www.instagram.com/eta_ret"
+                aria-label="Instagram"
+              >
+                <i class="fab fa-instagram"></i>
+              </a>
+            </div>
+            <div class="social-card">
+              <a href="https://wa.me/62895603730851" aria-label="WhatsApp">
+                <i class="fab fa-whatsapp"></i>
+              </a>
+            </div>
+            <div class="social-card">
+              <a href="mailto:retha.teja2403@gmail.com" aria-label="Email">
+                <i class="fas fa-envelope"></i>
+              </a>
+            </div>
+            <div class="social-card">
+              <a href="https://www.tiktok.com/@rethateja" aria-label="TikTok">
+                <i class="fab fa-tiktok"></i>
+              </a>
+            </div>
+          </div>
+
+          <button
+            class="contact-button"
+            onclick="alert('Contact me at retha.teja2403@gmail.com')"
+          >
+            Contact Me
+          </button>
+        </div>
+      </section>
+      <!-- My Favorite Things -->
+      <section class="favorites container" id="favorites">
+        <h2>My Favorite Things</h2>
+        <div class="favorites-grid">
+          <!-- Card 1 -->
+          <div class="favorite-card span-row">
+            <img
+              src="https://images.unsplash.com/photo-1570945880236-10f34833a271?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3Dhttps://images.unsplash.com/photo-1570945880236-10f34833a271?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              alt="Coffee"
+            />
+            <p>I love starting my day with a cup of coffee.</p>
+          </div>
+          <!-- Card 2 -->
+          <div class="favorite-card span-col">
+            <img src="https://images.unsplash.com/photo-1725582205524-6c7c268aee97?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Books" />
+            <p>Reading novels and self-development books inspires me.</p>
+          </div>
+          <!-- Card 3 -->
+          <div class="favorite-card">
+            <img
+              src="https://images.unsplash.com/photo-1623578240987-29a4d9ec1973?q=80&w=765&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              alt="Travel"
+            />
+            <p>Traveling to new places always excites me.</p>
+          </div>
+          <!-- Card 4 -->
+          <div class="favorite-card ">
+            <img src="https://images.unsplash.com/photo-1726748236530-3b9ed9be7740?q=80&w=764&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Music" />
+            <p>Listening to music helps me relax and focus.</p>
+          </div>
+          <!-- Card 5 -->
+          <div class="favorite-card ">
+            <img
+              src="https://images.unsplash.com/photo-1663507897721-c6c216a8fb28?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              alt="Coding"
+            />
+            <p>Coding is my way to express creativity and solve problems.</p>
+          </div>
+          <!-- Card 6 -->
+          <div class="favorite-card">
+            <img src="https://plus.unsplash.com/premium_photo-1667943534028-522794c2eb28?q=80&w=1169&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Art" />
+            <p>I admire artworks and enjoy sketching in my free time.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer id="hobbies">
+      <div class="container footer-content">
+        <h2>Hobbies</h2>
+        <div class="hobbies-container">
+          <div class="hobby-item">HIKING</div>
+          <div class="hobby-item">PHOTOGRAPHY</div>
+          <div class="hobby-item">PLAYING PIANO</div>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      // Mobile menu toggle
+      const menuToggle = document.getElementById("menuToggle");
+      const navMenu = document.getElementById("navMenu");
+
+      menuToggle.addEventListener("click", () => {
+        navMenu.classList.toggle("active");
+      });
+
+      // Close menu when clicking on a link
+      document.querySelectorAll(".nav-menu a").forEach((link) => {
+        link.addEventListener("click", () => {
+          navMenu.classList.remove("active");
+        });
+      });
+    </script>
+  </body>
+</html>
